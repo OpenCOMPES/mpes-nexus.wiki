@@ -4,3 +4,7 @@ The scope of this wiki is to reproduce in detail the structure of the data and m
 - # [General parameters](https://github.com/OpenCOMPES/mpes-nexus/wiki/General-parameters)
 - # Entry specific parameters
 - # User parameters
+- # Instrumentation parameters
+- # Source information
+- # Beam
+- # Monochromator
