@@ -1,4 +1,4 @@
-# mpes-nexus metadata parameter tree
+# mpes-nexus
 
 ## [General parameters](https://github.com/OpenCOMPES/mpes-nexus/wiki/Another-page)
 - [experiment_title](https://github.com/OpenCOMPES/mpes-nexus/wiki/experimental_title)
