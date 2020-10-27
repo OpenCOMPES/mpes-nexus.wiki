@@ -10,3 +10,6 @@
 - entry_start_time
 
 ## User parameters
+- name
+- role
+- affiliation
