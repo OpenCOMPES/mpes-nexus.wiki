@@ -5,5 +5,8 @@
 - experiment_location
 
 ## Entry specific parameters
+- entry_title
+- entry_identifier
+- entry_start_time
 
 ## User parameters
