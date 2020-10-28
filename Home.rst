@@ -13,4 +13,6 @@ Source information
 
 Beam
 
-Monochromator `Manipulator information <https://github.com/OpenCOMPES/mpes-nexus/wiki/Manipulator-information>`_
+Monochromator
+
+`Manipulator information <https://github.com/OpenCOMPES/mpes-nexus/wiki/Manipulator-information>`_
