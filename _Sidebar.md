@@ -1,6 +1,6 @@
 **Parameter tree**
 
-[**Home**](https://github.com/OpenCOMPES/mpes-nexus/wiki)
+### [Home](https://github.com/OpenCOMPES/mpes-nexus/wiki)
 
 ### [General parameters](https://github.com/OpenCOMPES/mpes-nexus/wiki/General-parameters)
 - [experimental_title](https://github.com/OpenCOMPES/mpes-nexus/wiki/GP_experimental_title)
