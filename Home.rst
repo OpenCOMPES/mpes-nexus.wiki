@@ -16,3 +16,6 @@ Beam
 Monochromator
 
 `Manipulator information <https://github.com/OpenCOMPES/mpes-nexus/wiki/Manipulator-information>`_
+    `name <https://github.com/OpenCOMPES/mpes-nexus/wiki/MI_name>`_
+    `description <https://github.com/OpenCOMPES/mpes-nexus/wiki/MI_description>`_
+    `type <https://github.com/OpenCOMPES/mpes-nexus/wiki/MI_type>`_
