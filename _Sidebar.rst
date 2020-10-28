@@ -1,6 +1,6 @@
 # mpes-nexus
 
-General parameters <https://github.com/OpenCOMPES/mpes-nexus/wiki/General-parameters>`_
+General parameters `<https://github.com/OpenCOMPES/mpes-nexus/wiki/General-parameters>`_
     `experiment_title <https://github.com/OpenCOMPES/mpes-nexus/wiki/experimental_title>`_
     experiment_location
 
