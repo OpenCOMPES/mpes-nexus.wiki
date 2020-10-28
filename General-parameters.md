@@ -1,2 +1,0 @@
-- experiment_title
-- experiment_location
