@@ -1,0 +1,11 @@
+Welcome to the mpes-nexus wiki!
+The scope of this wiki is to reproduce in detail the structure of the data and metadata standard that is being developed, to make it easily searchable. It is also conceived as an accessible way to stimulate the discussion on the details of the structure.
+
+- `General parameters <https://github.com/OpenCOMPES/mpes-nexus/wiki/General-parameters>`_
+- Entry specific parameters
+- User parameters
+- Instrumentation parameters
+- Source information
+- Beam
+- Monochromator
+- `Manipulator information <https://github.com/OpenCOMPES/mpes-nexus/wiki/Manipulator-information>`_
