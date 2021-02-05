@@ -1,4 +1,7 @@
 Welcome to the mpes-nexus wiki!
+
+**!!!If you have any questions, proposals or problems, [create an issue](https://github.com/OpenCOMPES/mpes-nexus/issues/new) and we're happy to discuss it!!!**
+
 The scope of this wiki is to reproduce in detail the structure of the data and metadata standard that is being developed, to make it easily searchable. It is also conceived as an accessible way to stimulate the discussion on the details of the structure.
 
 ### [General parameters](https://github.com/OpenCOMPES/mpes-nexus/wiki/General-parameters)
